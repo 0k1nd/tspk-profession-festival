@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фестиваль «Знакомство с профессией» — ТСПК</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__badge">ТСПК</span>
+        <span class="logo__text">Фестиваль<br>«Знакомство с профессией»</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about"        class="nav__link">О фестивале</a>
+        <a href="#directions"   class="nav__link">Направления</a>
+        <a href="#program"      class="nav__link">Программа</a>
+        <a href="#participants" class="nav__link">Участникам</a>
+        <a href="#contacts"     class="nav__link">Контакты</a>
+        <a href="#register"     class="btn btn--primary btn--sm">Записаться</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero__overlay">
+        <!-- Фоновое изображение: папка img/, файл hero-bg.jpg — фото холла или корпуса ТСПК -->
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__tag">ТСПК · Тольятти · 2026</span>
+          <h1 class="hero__title">Фестиваль<br>«Знакомство<br>с профессией»</h1>
+          <p class="hero__sub">Профориентационное событие для школьников, родителей, абитуриентов и детей с ОВЗ. Попробуй себя в роли педагога, тренера или IT-специалиста — в игровом формате, без скучных лекций.</p>
+          <div class="hero__actions">
+            <a href="#register" class="btn btn--accent btn--lg">Принять участие</a>
+            <a href="#about"    class="btn btn--ghost  btn--lg">Узнать больше</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong>5</strong><span>направлений</span>
+            </div>
+            <div class="hero__stat">
+              <strong>0 ₽</strong><span>вход бесплатный</span>
+            </div>
+            <div class="hero__stat">
+              <strong>1 день</strong><span>насыщенной программы</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__photo-frame" aria-hidden="true">
+            <div class="hero__photo-inner">
+              <img src="images/hero-bg.png" alt="Фестиваль «Знакомство с профессией» в ТСПК">
+            </div>
+            <div class="hero__photo-badge">
+              <span>🎓</span>
+              <span>Ведущий педагогический<br>колледж Самарской области</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__label">01 — О фестивале</div>
+        <div class="about__inner">
+          <div class="about__text">
+            <h2 class="section__title">Что такое фестиваль<br>«Знакомство с профессией»?</h2>
+            <p>Фестиваль — это живое профориентационное событие, где школьники и дети с ОВЗ не просто слушают о профессиях, а сразу пробуют себя в них. Всё проходит в игровой форме: интерактивные задания, мастер-классы и мини-проекты под руководством студентов и преподавателей.</p>
+            <p>Тольяттинский социально-педагогический колледж — ведущий педагогический колледж Самарской области, где современная педагогика сочетается с робототехникой, медиа, онлайн-проектами и работой с искусственным интеллектом. Приходите убедиться в этом сами.</p>
+          </div>
+          <ul class="about__list">
+            <li class="about__item">
+              <span class="about__icon">🎯</span>
+              <div>
+                <strong>Ранняя профориентация</strong>
+                <p>Знакомство с профессиями педагога, тренера и IT-специалиста в доступном игровом формате</p>
+              </div>
+            </li>
+            <li class="about__item">
+              <span class="about__icon">♿</span>
+              <div>
+                <strong>Инклюзивная среда</strong>
+                <p>Специальные активности для детей с ОВЗ, опыт успешной социализации и командной работы</p>
+              </div>
+            </li>
+            <li class="about__item">
+              <span class="about__icon">💬</span>
+              <div>
+                <strong>Живое общение</strong>
+                <p>Возможность задать вопросы студентам и преподавателям, узнать о поступлении из первых уст</p>
+              </div>
+            </li>
+            <li class="about__item">
+              <span class="about__icon">🎓</span>
+              <div>
+                <strong>Реальные программы</strong>
+                <p>Знакомство с образовательными программами ТСПК и реальными условиями обучения в колледже</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section directions" id="directions">
+      <div class="container">
+        <div class="section__label">02 — Направления фестиваля</div>
+        <h2 class="section__title">Попробуй себя в пяти направлениях</h2>
+        <p class="section__sub">Каждое направление — отдельная зона с мастер-классами и интерактивными заданиями</p>
+        <div class="directions__grid">
+
+          <article class="card card--violet">
+            <div class="card__num">01</div>
+            <div class="card__icon">🧸</div>
+            <h3 class="card__title">Воспитатель дошкольного образования</h3>
+            <p class="card__desc">Проведи развивающее занятие с куклами, разработай мини-проект по речевому развитию и почувствуй, каково это — быть первым воспитателем для малыша.</p>
+            <span class="card__tag">Мастер-класс · Игровое занятие</span>
+          </article>
+
+          <article class="card card--blue">
+            <div class="card__num">02</div>
+            <div class="card__icon">📚</div>
+            <h3 class="card__title">Учитель начальных классов</h3>
+            <p class="card__desc">Проведи урок по методике начальной школы, создай интерактивное задание и попробуй себя в роли первого учителя для школьника.</p>
+            <span class="card__tag">Интерактивный урок</span>
+          </article>
+
+          <article class="card card--amber">
+            <div class="card__num">03</div>
+            <div class="card__icon">🎨</div>
+            <h3 class="card__title">Педагог дополнительного образования</h3>
+            <p class="card__desc">Творческие мастер-классы, медиа и онлайн-проекты: создай рисунок, сними мини-ролик или придумай собственную образовательную игру.</p>
+            <span class="card__tag">Творчество · Медиа</span>
+          </article>
+
+          <article class="card card--green">
+            <div class="card__num">04</div>
+            <div class="card__icon">🏅</div>
+            <h3 class="card__title">Физическая культура и спорт / АФК</h3>
+            <p class="card__desc">Попробуй спортивные активности и адаптивные упражнения, познакомься с профессией тренера и специалиста по адаптивной физкультуре.</p>
+            <span class="card__tag">Спорт · АФК</span>
+          </article>
+
+          <article class="card card--coral">
+            <div class="card__num">05</div>
+            <div class="card__icon">💻</div>
+            <h3 class="card__title">Информационные технологии</h3>
+            <p class="card__desc">Программирование, робототехника, работа с ИИ — создай простую программу или управляй роботом под руководством студентов IT-направления.</p>
+            <span class="card__tag">Роботехника · ИИ · Код</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section program" id="program">
+      <div class="container">
+        <div class="section__label">03 — Программа дня</div>
+        <h2 class="section__title">Как пройдёт фестиваль</h2>
+        <div class="timeline">
+
+          <div class="timeline__item">
+            <div class="timeline__time">09:00</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Регистрация участников</h3>
+              <p>Встречаем гостей, выдаём программы и бейджи. Работает фотозона и тематические стенды каждого из пяти направлений.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__time">10:00</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Торжественное открытие</h3>
+              <p>Приветственное слово директора колледжа, представление команды фестиваля и краткий обзор всех пяти направлений.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__time">10:30</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Мастер-классы по направлениям</h3>
+              <p>Интерактивные зоны работают параллельно — участники выбирают сами. Каждая зона проводит два мини-занятия по 20 минут с возможностью переключиться.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__time">12:30</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Экскурсия по колледжу</h3>
+              <p>Студенты-гиды проводят по учебным корпусам, спортивному залу, медиастудии и IT-лаборатории ТСПК.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__time">13:30</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Встреча с приёмной комиссией</h3>
+              <p>Ответы на вопросы о поступлении, условиях обучения, льготах и стипендиях. Для родителей — отдельная консультационная зона.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__time">14:30</div>
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Подведение итогов и награждение</h3>
+              <p>Дипломы и памятные подарки участникам, общая фотография, неформальное общение со студентами и преподавателями.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="participants">
+      <div class="container">
+        <div class="section__label">04 — Участникам</div>
+        <h2 class="section__title">Частые вопросы</h2>
+        <div class="faq__grid">
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-1">
+              Кто может участвовать?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-1" hidden>
+              <p>Фестиваль открыт для школьников 7–11 классов, их родителей, детей с ОВЗ и всех, кто интересуется педагогическими профессиями. Специальные адаптированные активности предусмотрены для участников с особыми образовательными потребностями.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-2">
+              Участие платное?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-2" hidden>
+              <p>Нет, участие в фестивале полностью бесплатное. Мастер-классы, экскурсия, все материалы для занятий и диплом участника — всё включено без дополнительных трат.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-3">
+              Нужно ли заранее регистрироваться?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-3" hidden>
+              <p>Регистрация желательна — это поможет нам подготовить материалы под количество участников и зарезервировать место в нужном направлении. Заполните форму ниже или позвоните в приёмную комиссию.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-4">
+              Что взять с собой?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-4" hidden>
+              <p>Удобную одежду и сменную обувь (для спортивной зоны понадобятся кроссовки), хорошее настроение и желание пробовать новое. Все расходные материалы для мастер-классов предоставляются бесплатно.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-5">
+              Могут ли прийти родители?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-5" hidden>
+              <p>Конечно! Родители и сопровождающие приглашаются на открытие, экскурсию и консультацию с приёмной комиссией. Для них предусмотрена отдельная информационная зона с материалами о программах обучения.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-a-6">
+              Как добраться до ТСПК?
+              <span class="faq__arrow" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a" id="faq-a-6" hidden>
+              <p>Колледж находится по адресу: г. Тольятти, ул. Мурысева, 84. Удобно добираться на общественном транспорте. Точный маршрут и информацию о парковке уточняйте по телефону: 8 (8482) 24-10-25.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section register" id="register">
+      <div class="container">
+        <div class="section__label">05 — Регистрация</div>
+        <div class="register__inner">
+          <div class="register__info">
+            <h2 class="section__title">Записаться на фестиваль</h2>
+            <p>Заполните форму, и мы свяжемся с вами для подтверждения участия. Регистрация займёт меньше минуты.</p>
+            <ul class="register__perks">
+              <li><span class="perk__check">✓</span> Участие бесплатное</li>
+              <li><span class="perk__check">✓</span> Материалы для мастер-классов включены</li>
+              <li><span class="perk__check">✓</span> Диплом участника фестиваля</li>
+              <li><span class="perk__check">✓</span> Консультация приёмной комиссии</li>
+            </ul>
+            <div class="register__contact">
+              <p>Или позвоните напрямую:</p>
+              <a href="tel:+78482241025" class="register__phone">8 (8482) 24-10-25</a>
+            </div>
+          </div>
+
+          <form class="form" id="regForm" novalidate>
+            <div class="form__group">
+              <label class="form__label" for="name">ФИО <span>*</span></label>
+              <input class="form__input" type="text" id="name" name="name" placeholder="Иванов Иван Иванович" required>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="grade">Класс / курс <span>*</span></label>
+                <input class="form__input" type="text" id="grade" name="grade" placeholder="9 класс" required>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="school">Школа / учреждение <span>*</span></label>
+                <input class="form__input" type="text" id="school" name="school" placeholder="МБОУ Школа № 1" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="phone">Телефон <span>*</span></label>
+                <input class="form__input" type="tel" id="phone" name="phone" placeholder="+7 (000) 000-00-00" required>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="email">Email</label>
+                <input class="form__input" type="email" id="email" name="email" placeholder="example@mail.ru">
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="direction">Интересующее направление <span>*</span></label>
+              <select class="form__select" id="direction" name="direction" required>
+                <option value="" disabled selected>Выберите направление</option>
+                <option value="doshkol">Воспитатель дошкольного образования</option>
+                <option value="nachalka">Учитель начальных классов</option>
+                <option value="dop">Педагог дополнительного образования</option>
+                <option value="sport">Физическая культура и спорт / АФК</option>
+                <option value="it">Информационные технологии</option>
+              </select>
+            </div>
+            <div class="form__group form__group--check">
+              <label class="form__checkbox">
+                <input type="checkbox" id="consent" name="consent" required>
+                <span class="form__checkmark" aria-hidden="true"></span>
+                <span class="form__checkbox-text">Я согласен(а) на обработку персональных данных в соответствии с законодательством РФ <span class="required-mark">*</span></span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn--accent btn--lg form__submit">Отправить заявку</button>
+            <div class="form__success" id="formSuccess" hidden role="status">
+              <span class="form__success-icon">✓</span>
+              Заявка отправлена! Мы свяжемся с вами в ближайшее время.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__badge">ТСПК</span>
+        <p class="footer__brand-name">Тольяттинский<br>социально-педагогический<br>колледж</p>
+        <p class="footer__brand-desc">Ведущий педагогический колледж Самарской области</p>
+      </div>
+      <div class="footer__contacts">
+        <h4>Контакты</h4>
+        <ul class="footer__contact-list">
+          <li>
+            <span class="footer__contact-icon">📍</span>
+            <span>г. Тольятти, ул. Мурысева, 84</span>
+          </li>
+          <li>
+            <span class="footer__contact-icon">📞</span>
+            <a href="tel:+78482241025">8 (8482) 24-10-25</a>
+          </li>
+          <li>
+            <span class="footer__contact-icon">✉️</span>
+            <a href="mailto:info@tspk.ru">info@tspk.ru</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__socials">
+        <h4>Мы в соцсетях</h4>
+        <div class="socials">
+          <a href="#" class="social-link" aria-label="ВКонтакте" title="ВКонтакте">
+            <!-- Иконка: папка img/icons/, файл vk.svg — логотип ВКонтакте -->
+            <span class="social-link__abbr">ВК</span>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube" title="YouTube">
+            <!-- Иконка: папка img/icons/, файл youtube.svg — логотип YouTube -->
+            <span class="social-link__abbr">YT</span>
+          </a>
+          <a href="#" class="social-link" aria-label="Telegram" title="Telegram">
+            <!-- Иконка: папка img/icons/, файл telegram.svg — логотип Telegram -->
+            <span class="social-link__abbr">TG</span>
+          </a>
+        </div>
+        <p class="footer__socials-hint">Подпишитесь, чтобы<br>не пропустить новости</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© ТСПК, 2026 · Фестиваль «Знакомство с профессией»</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
